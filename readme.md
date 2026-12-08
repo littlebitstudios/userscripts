@@ -27,6 +27,7 @@ Install links in this file come from Tangled. You can use the "raw" buttons in t
   - [Install this userscript](https://tangled.org/littlebitstudios.com/userscripts/raw/main/switch-nostr-clients.user.js)
 - **youtube-to-polycentric:** Adds a link above YouTube comments sections to open a page on harbor.social, so users of the YouTube website can see comments left by users of alternative YouTube client Grayjay.
   - ***The script's display name, URLs, and other user-facing elements have been changed to work with the new Harbor system. The file name remains the same to not break updates for users of the old Polycentric and this userscript.***
+  - You don't need this userscript anymore; Harbor released the Harbor Anywhere extension (for Firefox and Chromium). Download at [on Harbor's website](https://join.harbor.social/apps) alongside Harbor Mobile.
   - [Install this userscript](https://tangled.org/littlebitstudios.com/userscripts/raw/main/youtube-to-polycentric.user.js)
 
 The code in this repository is open-source under the MIT license.
